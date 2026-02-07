@@ -1,0 +1,24 @@
+{
+  "name": "schema-org-viz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive Schema.org type hierarchy visualizer with D3.js force graph",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.1.1",
+    "vite": "^5.4.2"
+  }
+}
